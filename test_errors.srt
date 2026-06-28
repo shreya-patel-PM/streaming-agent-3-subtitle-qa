@@ -1,0 +1,51 @@
+1
+00:00:01,000 --> 00:00:04,000
+Welcome to StreamMind, your home
+for premium entertainment.
+
+2
+00:00:04,100 --> 00:00:04,600
+This subtitle is way too short to read comfortably and has too many characters.
+
+3
+00:00:05,000 --> 00:00:07,500
+Tonight we bring you an exclusive
+look behind the scenes of
+our latest production this season.
+
+4
+00:00:07,400 --> 00:00:09,000
+This overlaps with the previous subtitle timing.
+
+5
+00:00:10,000 --> 00:00:25,000
+This subtitle stays on screen for fifteen seconds which is far too long for any viewer to reasonably need.
+
+6
+00:00:26,000 --> 00:00:27,200
+The detective said he would find the truth...
+But later she mentioned the clue was lost…
+
+7
+00:00:28,000 --> 00:00:29,500
+(mysterious music playing in background)
+
+8
+00:00:30,000 --> 00:00:33,000
+Detective Mackenzie arrived at the scene.
+
+9
+00:00:34,000 --> 00:00:36,000
+detective mackenzie looked around carefully.
+
+10
+00:00:37,000 --> 00:00:38,000
+She noticed something
+unusual about the
+way the room was
+arranged that evening.
+
+11
+00:00:39,000 --> 00:00:40,500
+The case would never be the same
+
